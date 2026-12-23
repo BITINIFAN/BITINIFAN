@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=K%20S%20Rana&fontSize=70&fontAlignY=38&color=0:0F2027,100:2C5364&fontColor=FFFFFF" alt="K S Rana" />
-</p>
+![K S Rana - Profile Banner](assets/bitcoin-profile-banner.png)
 
 # Founder, Vistaar Growth Partners | Trader | AI-assisted builder
 
